@@ -1,6 +1,6 @@
 # EV-Share — Peer-to-Peer EV Charging Platform
 
-[![Live Demo](https://img.shields.io/badge/Demo-Live%20Website-success?style=for-the-badge&logo=vercel&logoColor=white)](https://ev-share-platform.vercel.app)
+[![Live Demo](https://img.shields.io/badge/Demo-Live%20Website-success?style=for-the-badge&logo=githubpages&logoColor=white)](https://shi13311.github.io/EV-share/)
 [![GitHub Repository](https://img.shields.io/badge/GitHub-shi13311%2FEV--share-181717?style=for-the-badge&logo=github)](https://github.com/shi13311/EV-share)
 
 [![MERN Stack](https://img.shields.io/badge/Stack-MERN%20%2B%20Redis-blue.svg)](https://nodejs.org/)
@@ -13,7 +13,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 > ### 🌐 Live Application Links
-> - **Live Web App (Frontend)**: [https://ev-share-platform.vercel.app](https://ev-share-platform.vercel.app)
+> - **Live Web App (GitHub Pages)**: [https://shi13311.github.io/EV-share/](https://shi13311.github.io/EV-share/)
 > - **Source Code (GitHub)**: [https://github.com/shi13311/EV-share](https://github.com/shi13311/EV-share)
 > - **API Health Check**: `https://your-backend-api.onrender.com/api/health`
 
