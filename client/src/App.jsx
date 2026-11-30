@@ -6,9 +6,12 @@ import AppRoutes from './routes/AppRoutes';
 import './App.css';
 
 export function App() {
+  const rawBase = import.meta.env.BASE_URL || '/';
+  const basename = rawBase.endsWith('/') && rawBase !== '/' ? rawBase.slice(0, -1) : rawBase;
+
   return (
     <ErrorBoundary>
-      <BrowserRouter basename={import.meta.env.BASE_URL}>
+      <BrowserRouter basename={basename === '/' ? undefined : basename}>
         <AuthProvider>
           <AppRoutes />
         </AuthProvider>
