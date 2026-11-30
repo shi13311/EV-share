@@ -1,0 +1,1 @@
+import{o as e,r as t}from"./createLucideIcon-BXLm2Wke.js";import{i as n}from"./authService-Bl8NbyfN.js";var r=e(t(),1),i=(e,t=!0)=>{(0,r.useEffect)(()=>{let r=document.title;return e&&(document.title=t?`${e} | ${n}`:e),()=>{document.title=r}},[e,t])};export{i as t};
