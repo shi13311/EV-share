@@ -1,18 +1,22 @@
 {
-  "name": "ev-share-platform",
+  "name": "ev-share",
   "version": "1.0.0",
-  "description": "Peer-to-Peer Home EV Charger Rental Network (MERN Stack Final Year Project)",
-  "main": "server.js",
+  "description": "EV-Share - Peer-to-Peer EV Charging Platform",
   "scripts": {
-    "start": "node server.js",
-    "open": "start index.html"
+    "build": "npm run build --prefix client",
+    "test": "npm test --prefix server",
+    "start": "npm run start --prefix server",
+    "server": "npm run dev --prefix server",
+    "server:start": "npm run start --prefix server",
+    "client": "npm run dev --prefix client",
+    "client:build": "npm run build --prefix client"
   },
-  "keywords": ["ev-charging", "p2p", "mern", "react", "mongodb", "green-tech"],
-  "author": "Ayush Chauhan",
-  "license": "MIT",
-  "dependencies": {
-    "cors": "^2.8.5",
-    "express": "^4.19.2",
-    "mongoose": "^8.3.1"
-  }
+  "keywords": [
+    "ev-share",
+    "peer-to-peer",
+    "ev-charging",
+    "mern"
+  ],
+  "author": "",
+  "license": "ISC"
 }

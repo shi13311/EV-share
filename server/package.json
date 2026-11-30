@@ -1,0 +1,46 @@
+{
+  "name": "ev-share-server",
+  "version": "1.0.0",
+  "description": "EV-Share Backend API - Peer-to-Peer EV Charging Platform",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "seed:admin": "node src/scripts/seedAdmin.js",
+    "test": "node test/runAuthTests.js && node test/runModule3Tests.js && node test/runModule7Tests.js",
+    "test:auth": "node test/runAuthTests.js",
+    "test:reset": "node test/runPasswordResetTests.js",
+    "test:module3": "node test/runModule3Tests.js",
+    "test:module6": "node test/runModule6Tests.js",
+    "test:module7": "node test/runModule7Tests.js"
+  },
+  "keywords": [
+    "ev-share",
+    "peer-to-peer",
+    "ev-charging",
+    "express",
+    "mongodb",
+    "redis"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^8.9.5",
+    "morgan": "^1.10.0",
+    "nodemailer": "^10.0.16",
+    "razorpay": "^2.9.8",
+    "redis": "^4.7.0"
+  },
+  "devDependencies": {
+    "mongodb-memory-server": "^11.3.0",
+    "nodemon": "^3.1.9"
+  }
+}
