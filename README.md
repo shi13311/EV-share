@@ -1,5 +1,8 @@
 # EV-Share — Peer-to-Peer EV Charging Platform
 
+[![Live Demo](https://img.shields.io/badge/Demo-Live%20Website-success?style=for-the-badge&logo=vercel&logoColor=white)](https://ev-share-platform.vercel.app)
+[![GitHub Repository](https://img.shields.io/badge/GitHub-shi13311%2FEV--share-181717?style=for-the-badge&logo=github)](https://github.com/shi13311/EV-share)
+
 [![MERN Stack](https://img.shields.io/badge/Stack-MERN%20%2B%20Redis-blue.svg)](https://nodejs.org/)
 [![Vite + React 19](https://img.shields.io/badge/Frontend-React%2019%20%2B%20Vite-61DAFB.svg)](https://react.dev/)
 [![Express.js](https://img.shields.io/badge/Backend-Express.js%204.x-black.svg)](https://expressjs.com/)
@@ -8,6 +11,11 @@
 [![Payment Gateway](https://img.shields.io/badge/Payments-Razorpay-0C2340.svg)](https://razorpay.com/)
 [![Test Coverage](https://img.shields.io/badge/Test%20Suite-249%2F249%20Passed%20(100%25)-brightgreen.svg)](file:///server/test/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
+> ### 🌐 Live Application Links
+> - **Live Web App (Frontend)**: [https://ev-share-platform.vercel.app](https://ev-share-platform.vercel.app)
+> - **Source Code (GitHub)**: [https://github.com/shi13311/EV-share](https://github.com/shi13311/EV-share)
+> - **API Health Check**: `https://your-backend-api.onrender.com/api/health`
 
 **EV-Share** is an enterprise-grade, peer-to-peer (P2P) electric vehicle charging marketplace built on the MERN stack. It bridges the critical charging infrastructure gap by enabling residential and commercial charger owners (**Hosts**) to monetize their private EV supply equipment, while providing **EV Drivers** with guaranteed, pre-reserved charging slots via real-time geospatial discovery, conflict-free booking concurrency, and secure automated payments.
 
